@@ -1,0 +1,3573 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-03",
+  "checked_at": "2026-12-03T08:52:51+08:00",
+  "scope": "逐項重開並重讀118個穩定政策ID所列98個不重複原始發布、主管機關資格與實施文件；96個來源取得可讀正文，1個教育局舊PDF下載連結仍回傳404，1個媒體頁阻擋自動存取，後者改以臺北市教育局原始發布補強。優先續查2個pending，並搜尋最近24小時台北、新北政策、市政及選後政策進度。判讀限已開啟原文，不等同獨立全面成效驗證。",
+  "note": "本輪逐項盤點台北62項、新北56項；重新開啟98個既有證據網址，其中96個原頁可讀，1個舊教育局PDF為404、1個媒體頁阻擋自動存取，後者已改以臺北市教育局原始發布補強。最近24小時官方更新包括新北交通八年回顧，但屬機關彙整的成效說法，未據此把競選承諾改寫為已完成。115項維持既有判讀，1項僅更新為官方實施來源、政策狀態不變；輝達北士科仍未取得建照或雜項執照核發及總部建築施工證明，AI教育仍缺全市逐校建置與驗收清冊，2項維持needs_followup。核對範圍限已列原文與本輪可取得資料，不是獨立全面成效驗證。",
+  "baseline_source": {
+    "file": "prototypes/v044-art-data.json",
+    "commit": "ba7d5fdc66928ff07eda0c1874aac2cc9921fb6c"
+  },
+  "new_sources": [
+    {
+      "id": "pa-childcare-subsidy",
+      "url": "https://dosw.gov.taipei/cp.aspx?n=46A2CAA8E124546D&s=1ADF41E184075E8A",
+      "title": "友善托育補助申請條件",
+      "publisher": "臺北市政府社會局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-childcare-voucher",
+      "url": "https://dosw.gov.taipei/News_Content.aspx?n=B2FFCD51DE49E16C&s=0D9B2035F304EBE3&sms=09BA849A6400B3FA",
+      "title": "定點臨托據點及服務（含新生兒臨托券）",
+      "publisher": "臺北市政府社會局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-health-rsv",
+      "url": "https://health.gov.taipei/cp.aspx?n=6C8A17ACE04EDE26&s=076FBE7D030901D9",
+      "title": "RSV補助常見問答",
+      "publisher": "臺北市政府衛生局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-housing-announcement",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=2044902FC839D045&s=C628D074125A7699&sms=72544237BBE4C5F6",
+      "title": "都更5099及大街廓都更政策發布",
+      "publisher": "臺北市政府秘書處",
+      "date": "2026-10-16",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-housing-consent",
+      "url": "https://uro.gov.taipei/News_Content.aspx?n=FDB0CAB1DD42E805&s=E0946179F1CA1C47&sms=72544237BBE4C5F6",
+      "title": "公辦都更意願比與法定同意比澄清",
+      "publisher": "臺北市都市更新處",
+      "date": "2026-10-16",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-housing-delivery",
+      "url": "https://uro.gov.taipei/News_Content.aspx?n=FDB0CAB1DD42E805&s=D1447611E6D11BEC&sms=72544237BBE4C5F6",
+      "title": "都更再加速：新制、審議及安置說明",
+      "publisher": "臺北市都市更新處",
+      "date": "2026-10-16",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-senior-current",
+      "url": "https://dosw.gov.taipei/cp.aspx?n=59C18B4C973AED21",
+      "title": "敬老悠遊卡優待及申請說明",
+      "publisher": "臺北市政府社會局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-city-july",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=AEBD9DC537051B10&sms=72544237BBE4C5F6",
+      "title": "115年7月新政說明",
+      "publisher": "臺北市政府觀光傳播局",
+      "date": "2026-06-29",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-family-latest",
+      "url": "https://www.nownews.com/news/6888933",
+      "title": "專訪談四年後公托免抽籤承諾",
+      "publisher": "NOWnews今日新聞",
+      "date": "2026-11-03",
+      "city": "taipei",
+      "tier": "news",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-birth-current-law",
+      "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL081869",
+      "title": "臺北市生育補助發放辦法",
+      "publisher": "臺北市政府法規查詢系統",
+      "date": "2026-09-03",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-workhours-current",
+      "url": "https://bola.gov.taipei/News_Content.aspx?n=43965B542D565B91&s=F16E42CDF16B98B9&sms=DCBBE05FAB91EBA0",
+      "title": "育兒減少工時不減薪補助：申請與核銷",
+      "publisher": "臺北市政府勞動局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-egg-current",
+      "url": "https://health.gov.taipei/cp.aspx?n=B9E2BC16F7EB04A3",
+      "title": "人工生殖及醫療性凍卵補助須知",
+      "publisher": "臺北市政府衛生局",
+      "date": null,
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-nt-shulin-industry",
+      "url": "https://www.cna.com.tw/news/aipl/202610100222.aspx",
+      "title": "李四川拚雙北AI科技廊帶 蘇巧慧攻鶯歌商圈觀光",
+      "publisher": "中央通訊社",
+      "date": "2026-10-10",
+      "city": "newtaipei",
+      "tier": "news",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "pa-tp-traffic-2-0",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=2044902FC839D045&s=23F1B1AFD0EB68C8&sms=72544237BBE4C5F6",
+      "title": "臺北交通安心行1.0升級2.0",
+      "publisher": "臺北市政府秘書處",
+      "date": "2026-11-04",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-05"
+    },
+    {
+      "id": "pa-nt-medical-current",
+      "url": "https://wedid.ntpc.gov.tw/Governance/Detail/n4DwlWD7v0BE",
+      "title": "爭取醫療區域重劃 擴展醫療資源",
+      "publisher": "新北市政府施政成果網",
+      "date": null,
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-11-05"
+    },
+    {
+      "id": "pa-nt-flood-current",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202604020021&id=28",
+      "title": "新北防汛會議：AI智慧平台全面啟動",
+      "publisher": "新北市政府水利局",
+      "date": "2026-04-02",
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-11-05"
+    },
+    {
+      "id": "pa-tp-lunch-yongan-20261105",
+      "city": "taipei",
+      "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-11-05/2516892.html",
+      "title": "「生生2克香鬆」還要師幫發 蔣萬安：已要求教育局檢討",
+      "publisher": "壹新聞",
+      "date": "2026-11-05",
+      "checkedAt": "2026-11-06",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-old-building-repair-20261105",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=9e25eb721ecf6c0c20564d162de38404&id=e8ca970cde5c00e1",
+      "title": "公私協力三重老屋翻新 獲「千萬神助攻」修繕補助",
+      "publisher": "新北市政府都市更新處",
+      "date": "2026-11-05",
+      "checkedAt": "2026-11-06",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-li-interview-20261105",
+      "city": "newtaipei",
+      "url": "https://www.taiwannews.com.tw/zh/news/6472384",
+      "title": "李四川提新北政見 籲釐清蘇巧純投資案爭議",
+      "publisher": "台灣英文新聞",
+      "date": "2026-11-05",
+      "checkedAt": "2026-11-06",
+      "tier": "interview"
+    },
+    {
+      "id": "pa-nt-li-renewal-interview-20261105",
+      "city": "newtaipei",
+      "url": "https://udn.com/news/story/124652/9858839",
+      "title": "「都更陪伴說」遭議論 李四川親解沈伯洋被講膚淺的原因",
+      "publisher": "聯合報",
+      "date": "2026-11-05",
+      "checkedAt": "2026-11-06",
+      "tier": "interview"
+    },
+    {
+      "id": "pa-nt-en-chu-kong-20261026",
+      "city": "newtaipei",
+      "url": "https://udn.com/vote2026/story/124652/9837928",
+      "title": "李四川、呂家愷聯合競總成立 拋大漢溪捷運、恩主公醫院擴建",
+      "publisher": "聯合報",
+      "date": "2026-10-26",
+      "checkedAt": "2026-11-06",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-school-lunch-plan-20261106",
+      "city": "taipei",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=501DFBF453174D5D&sms=72544237BBE4C5F6",
+      "title": "蔣萬安市長視察成淵高中供餐情形 指示推動營養午餐四大精進方案 全面強化校園食安",
+      "publisher": "臺北市政府教育局",
+      "date": "2026-11-06",
+      "checkedAt": "2026-11-07",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-shen-ganghu-20261107",
+      "city": "taipei",
+      "url": "https://newtalk.tw/news/view/2026-11-07/1069880",
+      "title": "「大洋流」內湖南港站聚集兩萬人 沈伯洋結合港湖特色說明政見",
+      "publisher": "Newtalk新聞",
+      "date": "2026-11-07",
+      "checkedAt": "2026-11-08",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-li-danhai-20261108",
+      "city": "newtaipei",
+      "url": "https://www.cna.com.tw/news/aloc/202611080150.aspx",
+      "title": "蘇巧慧粉紅超跑車隊掃街 李四川藍白大咖力挺",
+      "publisher": "中央社",
+      "date": "2026-11-08",
+      "checkedAt": "2026-11-09",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-sports-thinktank-20261108",
+      "city": "taipei",
+      "url": "https://www.taiwannews.com.tw/zh/news/6473625",
+      "title": "台北市長選戰拚場 蔣萬安談體育、沈伯洋提智庫",
+      "publisher": "台灣英文新聞",
+      "date": "2026-11-08",
+      "checkedAt": "2026-11-09",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-elderly-health-debate-20261108",
+      "city": "newtaipei",
+      "url": "https://www.cna.com.tw/news/aipl/202611080078.aspx",
+      "title": "藍白批政院不副署老福法修法 蘇巧慧盼預算回歸憲法",
+      "publisher": "中央社",
+      "date": "2026-11-08",
+      "checkedAt": "2026-11-09",
+      "tier": "news"
+    },
+    {
+      "city": "taipei",
+      "id": "pa-tp-beitou-ebus-20250702",
+      "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=D2699F50C3D7D37E&sms=72544237BBE4C5F6",
+      "title": "臺北捷運北投機廠電動公車共享充電場域正式啟用",
+      "publisher": "臺北市政府交通局／公共運輸處",
+      "date": "2025-07-02",
+      "checkedAt": "2026-11-10",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-shen-indigenous-20261110",
+      "city": "taipei",
+      "url": "https://www.cna.com.tw/news/aloc/202611100323.aspx",
+      "title": "沈伯洋推原民政見 盼打造多元共融都市原住民城市",
+      "publisher": "中央社",
+      "date": "2026-11-10",
+      "checkedAt": "2026-11-11",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-mayor-policy-roundup-20261110",
+      "city": "newtaipei",
+      "url": "https://news.pts.org.tw/article/835153",
+      "title": "針對老屋都更、青年就業等議題 新北市長候選人各提解方",
+      "publisher": "公視新聞",
+      "date": "2026-11-10",
+      "checkedAt": "2026-11-11",
+      "tier": "news"
+    },
+    {
+      "city": "taipei",
+      "id": "pa-cec-mayor-qualification-20261016-tp",
+      "url": "https://web.cec.gov.tw/central/article/65212",
+      "title": "中選會審定115年直轄市長候選人資格",
+      "publisher": "中央選舉委員會",
+      "date": "2026-10-16",
+      "checkedAt": "2026-11-13T08:35:06+08:00",
+      "tier": "official"
+    },
+    {
+      "city": "newtaipei",
+      "id": "pa-cec-mayor-qualification-20261016-nt",
+      "url": "https://web.cec.gov.tw/central/article/65212",
+      "title": "中選會審定115年直轄市長候選人資格",
+      "publisher": "中央選舉委員會",
+      "date": "2026-10-16",
+      "checkedAt": "2026-11-13T08:35:06+08:00",
+      "tier": "official"
+    },
+    {
+      "city": "taipei",
+      "id": "pa-dual-city-bus-pass-20261112-tp",
+      "url": "https://www.cna.com.tw/news/aloc/202611120136.aspx",
+      "title": "蔣萬安、李四川提雙北公車399定期票政見",
+      "publisher": "中央社",
+      "date": "2026-11-12",
+      "checkedAt": "2026-11-13T08:35:06+08:00",
+      "tier": "news"
+    },
+    {
+      "city": "newtaipei",
+      "id": "pa-dual-city-bus-pass-20261112-nt",
+      "url": "https://www.cna.com.tw/news/aloc/202611120136.aspx",
+      "title": "蔣萬安、李四川提雙北公車399定期票政見",
+      "publisher": "中央社",
+      "date": "2026-11-12",
+      "checkedAt": "2026-11-13T08:35:06+08:00",
+      "tier": "news"
+    },
+    {
+      "city": "taipei",
+      "id": "pa-shen-city-stitching-20261112",
+      "url": "https://www.cna.com.tw/news/aloc/202611120151.aspx",
+      "title": "沈伯洋推城市縫合三策略",
+      "publisher": "中央社",
+      "date": "2026-11-12",
+      "checkedAt": "2026-11-13T08:35:06+08:00",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-nvidia-progress-20261113",
+      "city": "taipei",
+      "url": "https://jc.land.gov.taipei/News_Content.aspx?n=6FA626E62FEDAA75&s=399C8CF37DD8B114&sms=72544237BBE4C5F6",
+      "title": "北市府：輝達北士科海外總部履約一切正常，籌建如期推進",
+      "publisher": "臺北市政府地政局",
+      "date": "2026-11-13",
+      "checkedAt": "2026-11-14",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-mayoral-forum-20261113",
+      "city": "newtaipei",
+      "url": "https://news.pts.org.tw/article/835583",
+      "title": "新北市長政見發表會登場 李四川、蘇巧慧交鋒都更與交通建設",
+      "publisher": "公視新聞",
+      "date": "2026-11-13",
+      "checkedAt": "2026-11-14",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-mayoral-forum-20261114-cna",
+      "city": "taipei",
+      "url": "https://www.cna.com.tw/news/aloc/202611140178.aspx",
+      "title": "台北市長選舉首場公辦政見發表會：既有措施與未來承諾",
+      "publisher": "中央社",
+      "date": "2026-11-14",
+      "checkedAt": "2026-11-15",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-mayoral-forum-20261114-policy-list",
+      "city": "taipei",
+      "url": "https://www.taiwannews.com.tw/zh/news/6476378",
+      "title": "台北市長政見發表會：交通、住宅、育兒、教育與長照政策清單",
+      "publisher": "台灣英文新聞",
+      "date": "2026-11-14",
+      "checkedAt": "2026-11-15",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-banqiao-tod-20261116",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4b7d6c26c20d119ab3&id=e8ca970cde5c00e1",
+      "title": "新北環狀線板橋站捷運開發案正式動工",
+      "publisher": "新北市政府捷運工程局",
+      "date": "2026-11-16",
+      "checkedAt": "2026-11-17T08:49:39+08:00",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-ai-education-mou-20261116",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4bb588fe7d5c0917fe&id=e8ca970cde5c00e1",
+      "title": "讓AI更懂教育：新北攜手國北教大簽署合作備忘錄",
+      "publisher": "新北市政府教育局",
+      "date": "2026-11-16",
+      "checkedAt": "2026-11-17T08:49:39+08:00",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-frc-robotics-20261116",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4b086f6673e07a64a8&id=e8ca970cde5c00e1",
+      "title": "新北8年投入逾2億元深耕機器人教育",
+      "publisher": "新北市政府教育局",
+      "date": "2026-11-16",
+      "checkedAt": "2026-11-17T08:49:39+08:00",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-mayor-candidate-register-20261117",
+      "city": "taipei",
+      "url": "https://www.cec.gov.tw/api/file/b74a02c0-b39e-4258-afd8-eb31787b0eb0.pdf",
+      "title": "115年臺北市市長選舉候選人登記冊",
+      "publisher": "中央選舉委員會",
+      "date": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-mayor-election-bulletin-20261117",
+      "city": "taipei",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "title": "115年臺北市市長選舉選舉公報",
+      "publisher": "中央選舉委員會",
+      "date": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-mayor-election-bulletin-20261117",
+      "city": "newtaipei",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "title": "115年新北市市長選舉選舉公報",
+      "publisher": "中央選舉委員會",
+      "date": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-songshan-bulletin-response-20261117",
+      "city": "taipei",
+      "url": "https://www.cna.com.tw/news/aloc/202611170124.aspx",
+      "title": "選舉公報未列松機遷移 蔣萬安稱未撤回",
+      "publisher": "中央社",
+      "date": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-education-progress-report-2026",
+      "city": "taipei",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTQtN%2BaVmeiCsuWxgOitsOacg%2BW3peS9nOWgseWRiijlrprnqL8pLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzQyL3JlbGZpbGUvMTY2MDUvOTU1NTAxNC81NTVlZmIyMC0wZmM1LTRlNjUtODFiYi1kNzY0ZjE1YTZlZDAucGRm",
+      "title": "臺北市議會第14屆第7次定期大會教育局工作報告",
+      "publisher": "臺北市政府教育局",
+      "date": "2026-04-01",
+      "checkedAt": "2026-11-18",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-ruifang-tourism-20261118",
+      "city": "newtaipei",
+      "url": "https://www.cna.com.tw/news/aipl/202611180298.aspx",
+      "title": "瑞芳車掃：李四川提出九份觀光纜車與水金九舊坑道台車",
+      "publisher": "中央社",
+      "date": "2026-11-18",
+      "checkedAt": "2026-11-19",
+      "tier": "news"
+    },
+    {
+      "id": "pa-nt-sanchong-retention-20261118",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=ecd3afb3783f895503bdfe0b97020770&id=e8ca970cde5c00e1",
+      "title": "三重高中3800噸滯洪池完工，導入智慧防汛調度",
+      "publisher": "新北市政府水利局",
+      "date": "2026-11-18",
+      "checkedAt": "2026-11-19",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-huachiao-retention-20261119",
+      "city": "newtaipei",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=c9c79c875d18c4465a23d810a1f54c03&id=e8ca970cde5c00e1",
+      "title": "花僑高中透水保水工程完工，新增4,043噸滯洪量",
+      "publisher": "新北市政府水利局",
+      "date": "2026-11-19",
+      "checkedAt": "2026-11-20",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-meet-taipei-20261119",
+      "city": "taipei",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=763DA6DA82567A1E&sms=72544237BBE4C5F6",
+      "title": "2026 Meet Taipei臺北館集結20家新創",
+      "publisher": "臺北市政府產業發展局",
+      "date": "2026-11-19",
+      "checkedAt": "2026-11-20",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-linyi-urban-renewal-20261119",
+      "city": "taipei",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=6E9809464E44529D&sms=72544237BBE4C5F6",
+      "title": "中正臨沂映華公辦都更招商說明會",
+      "publisher": "臺北市政府都市發展局",
+      "date": "2026-11-19",
+      "checkedAt": "2026-11-20",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-cleaning-workers-welfare-20261122",
+      "city": "newtaipei",
+      "url": "https://www.cna.com.tw/news/aipl/202611220071.aspx",
+      "title": "李四川提出清潔隊員日夜點費、年度健檢與環保車汰換承諾",
+      "publisher": "中央社",
+      "date": "2026-11-22",
+      "checkedAt": "2026-11-23",
+      "tier": "news"
+    },
+    {
+      "id": "pa-tp-beishike-six-stars-20261124",
+      "city": "taipei",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=611A0C5A644508E4&sms=72544237BBE4C5F6",
+      "title": "北士科AI Powerhouse 六星啟航串聯產業與生活",
+      "publisher": "臺北市政府秘書處",
+      "date": "2026-11-24",
+      "checkedAt": "2026-11-25",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-robotics-curriculum-20261125",
+      "city": "taipei",
+      "url": "https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&s=210206BB07E8066B&sms=72544237BBE4C5F6",
+      "title": "讓AI與機器人走進日常課堂：發布國中小機器人微課程手冊",
+      "publisher": "臺北市政府教育局",
+      "date": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "tier": "official"
+    },
+    {
+      "id": "pa-tp-pedestrian-award-20261126",
+      "city": "taipei",
+      "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=DCD351055DBC1BBD&sms=72544237BBE4C5F6",
+      "title": "臺北市榮獲國土署行人交通安全設施考核雙優等",
+      "publisher": "臺北市政府交通局",
+      "date": "2026-11-26",
+      "checkedAt": "2026-11-27T08:46:35+08:00",
+      "tier": "official"
+    },
+    {
+      "id": "pa-nt-green-commute-20261126",
+      "city": "newtaipei",
+      "url": "https://www.traffic.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=bba493e835b5f04d0f4e935afc4c7e35&id=54fa46e9e522dde4&mserno=39e5192ff77897e0ae099c1886ca9b09",
+      "title": "新北綠色通勤摘金：交通局獲事業綠色通勤標章金級",
+      "publisher": "新北市政府交通局",
+      "date": "2026-11-26",
+      "checkedAt": "2026-11-27T08:46:35+08:00",
+      "tier": "official"
+    },
+    {
+      "id": "pa-cec-tp-election-results-20261128",
+      "url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "title": "115年地方公職人員選舉開票結果",
+      "publisher": "臺北市選舉委員會",
+      "date": "2026-11-28",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-11-29T09:02:56+08:00"
+    },
+    {
+      "id": "pa-cec-nt-election-results-20261128",
+      "url": "https://web.cec.gov.tw/api/file/cbac1cbf-7ff6-4aab-8f75-247eb57ff7cb.pdf",
+      "title": "115年新北市市長選舉當選人名單（開票結果資料）",
+      "publisher": "新北市選舉委員會",
+      "date": "2026-11-28",
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-11-29T09:02:56+08:00"
+    },
+    {
+      "id": "pa-cec-taipei-results-20261128",
+      "url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "title": "115年地方公職人員選舉開票結果",
+      "publisher": "臺北市選舉委員會",
+      "date": "2026-11-28",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "pa-cec-newtaipei-results-20261128",
+      "url": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf",
+      "title": "115年新北市市長選舉結果清冊",
+      "publisher": "中央選舉委員會",
+      "date": "2026-11-28",
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "pa-tp-traffic-safety-20261130",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=EFFAB3A1BC426B61&sms=72544237BBE4C5F6",
+      "title": "北市今年1至10月交通事故死傷人數創近三年新低",
+      "publisher": "臺北市政府秘書處媒體事務組",
+      "date": "2026-11-30",
+      "city": "taipei",
+      "tier": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "pa-nt-xindian-urban-renewal-20261130",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=903eb1f3d7274c7f281ed7a2f5531c05&id=e8ca970cde5c00e1",
+      "title": "新店曦公辦都更案簽約",
+      "publisher": "新北市政府都市更新處",
+      "date": "2026-11-30",
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "pa-nt-future-ark-20261130",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=903eb1f3d7274c7f6f093e4c274fb084&id=e8ca970cde5c00e1",
+      "title": "新北技職未來方舟首推12門跨域課程",
+      "publisher": "新北市政府教育局",
+      "date": "2026-11-30",
+      "city": "newtaipei",
+      "tier": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "city": "newtaipei",
+      "id": "pa-nt-ai-park-sewer-bto-20261201",
+      "url": "https://www.economic.ntpc.gov.tw/Api/News/Page?id=8343",
+      "title": "新北國際AI＋智慧園區污水下水道BTO案開工",
+      "publisher": "新北市政府經濟發展局",
+      "date": "2026-12-01",
+      "checkedAt": "2026-12-02T08:38:59+08:00",
+      "tier": "official"
+    },
+    {
+      "city": "taipei",
+      "id": "pa-tp-milk-3-0-official-20260831",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=EA1F6FCB55E59DB4",
+      "title": "新學期健康啟程！「生生喝鮮奶3.0」向上照顧至國中學生",
+      "publisher": "臺北市政府教育局",
+      "date": "2026-08-31",
+      "checkedAt": "2026-12-03T08:52:51+08:00",
+      "tier": "official"
+    },
+    {
+      "city": "newtaipei",
+      "id": "pa-nt-transport-eight-years-20261202",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=998a125cd9f1b69be87167eba8531d50&id=e8ca970cde5c00e1",
+      "title": "新北8年翻轉交通 侯友宜：串聯四環八線、智慧運輸中心升級交通路網",
+      "publisher": "新北市政府新聞局",
+      "date": "2026-12-02",
+      "checkedAt": "2026-12-03T08:52:51+08:00",
+      "tier": "official"
+    }
+  ],
+  "overrides": {
+    "tp-rec-transport-2": {
+      "facts": [
+        "市府稱依 100 個易肇事路口比較，正交路口每萬車事故與死傷數比圓環少 63%",
+        "市府模擬：晨峰延滯約 127 秒降至 101 秒，昏峰由 124 秒升至 194 秒，增闢第五車道後預估約 130 秒",
+        "公視通車報導記載多數方向機車可直接左轉，福和橋往羅斯福路方向仍需待轉；現行動線以現場標線號誌為準",
+        "行人團體、部分學者與里長對公車效率、標線替代方案與巷弄出入提出不同意見",
+        "未取得可獨立核對的通車後事故原始統計，不以模擬減幅當實際成效"
+      ]
+    },
+    "tp-rec-transport-5": {
+      "facts": [
+        "報導截至2026年9月稱已完成5個里、84個里報名；大學里2025年改為限速20公里的行人優先區。",
+        "交通局稱2025年市政滿意度調查中有75.7%市民肯定行人改善；此為機關所述調查，未獨立驗證因果。",
+        "2026年11月4日市府表示部分指標雖達標但數據下滑，並點名公車依速限行駛比例須檢討。",
+        "市府所稱降低車速與事故屬成效主張；本輪未取得獨立全市成效評估。",
+        "2026年11月30日市府道安會報稱1至10月事故死傷指標低於去年同期與近三年平均，但中山、大安區自8月起事故逐月上升；屬機關會報說法，未獨立驗證因果。"
+      ],
+      "plain": "市府以里為單位推動行人友善改善；2026年11月4日並宣布1.0將進入尾聲，2.0以高齡友善、速度管理與人行環境連續性為後續方向，尚未完成項目仍須依期程辦理。",
+      "phase": "1.0執行中；2.0為後續規劃方向",
+      "sources": [
+        "tpr-s24",
+        "tpr-s25",
+        "pa-tp-traffic-2-0",
+        "pa-tp-traffic-safety-20261130"
+      ]
+    },
+    "tp-housing-1": {
+      "phase": "已宣布規劃，正式施行程序待確認",
+      "facts": [
+        "市府提出公辦都更首階段意願門檻由75%降至50%，以利進場評估與試算",
+        "後續試算意願及模擬選配仍有90%門檻",
+        "初期意願比不同於都市更新條例的法定同意比例"
+      ],
+      "sources": [
+        "tp-s6",
+        "tp-s7",
+        "tp-s8",
+        "pa-housing-announcement",
+        "pa-housing-consent"
+      ]
+    },
+    "tp-housing-2": {
+      "phase": "政策宣布，個案仍須法定程序",
+      "facts": [
+        "市府提出基地至少3000平方公尺，且位於捷運場站或水岸周邊等條件",
+        "基準容積擬由225%提高至300%，並導入公共服務回饋"
+      ],
+      "sources": [
+        "tp-s6",
+        "tp-s7",
+        "tp-s8",
+        "pa-housing-announcement"
+      ]
+    },
+    "tp-housing-3": {
+      "phase": "規劃願景",
+      "sources": [
+        "tp-s7",
+        "tp-s8",
+        "pa-housing-announcement"
+      ]
+    },
+    "tp-housing-4": {
+      "phase": "示範基地規劃",
+      "sources": [
+        "tp-s7",
+        "pa-housing-announcement"
+      ]
+    },
+    "tp-housing-5": {
+      "phase": "示範基地規劃",
+      "sources": [
+        "tp-s7",
+        "pa-housing-announcement"
+      ]
+    },
+    "tp-housing-7": {
+      "facts": [
+        "更新處表示將增加正式人力及專責科室",
+        "未取得實際增員已全部到位的文件",
+        "蔣萬安於11月14日公辦政見會承諾2027年增加105名都更審查與整合人力；屬競選承諾，實際編制與到位仍待文件。"
+      ],
+      "phase": "規劃2027年增加105名人力，實際編制與到位待核實",
+      "sources": [
+        "tp-s8",
+        "pa-housing-delivery",
+        "pa-tp-mayoral-forum-20261114-cna"
+      ]
+    },
+    "tp-rec-housing-3": {
+      "plain": "原報導記載南港機廠1區1442戶已分批入住；2區288戶動工，兩區合計規劃1730戶。",
+      "phase": "1區分批入住；2區興建中（依原報導）"
+    },
+    "tp-childcare-1": {
+      "phase": "2026年底新增量能目標；另提出四年後免抽籤承諾",
+      "facts": [
+        "盤點16處學校與公共空間",
+        "新增620個公托名額",
+        "2026年底前新增16處公托",
+        "公托目標由92處增至108處，可收托2628名幼兒",
+        "11月3日專訪報導載蔣萬安承諾朝四年後公托免抽籤目標努力",
+        "此為競選承諾，不代表目前每個家庭均可免抽籤入托"
+      ],
+      "sources": [
+        "tp-s15",
+        "tp-s16",
+        "pa-family-latest"
+      ]
+    },
+    "tp-childcare-2": {
+      "contentKind": "record",
+      "plain": "臺北市新生兒電子臨托券已開放申請，符合資格者至多取得8小時定點臨托服務。",
+      "phase": "2026年9月1日起開放申請",
+      "facts": [
+        "申請期間自2026年9月1日9時至2027年12月31日，必要時得延長",
+        "對象為2026年1月1日以後出生、滿6個月未滿1歲且設籍臺北市的新生兒",
+        "每人至多8小時，效期至滿2歲前一日；中正區晚間據點另須每小時自付100元"
+      ],
+      "sources": [
+        "tp-s15",
+        "pa-childcare-voucher"
+      ]
+    },
+    "tp-childcare-3": {
+      "contentKind": "record",
+      "plain": "臺北市友善托育補助已加碼，實際補助依送托類型及申請資格審核。",
+      "phase": "2026年7月1日起新標準",
+      "facts": [
+        "公辦民營社區公共托育家園每月友善托育補助自4000元提高為6000元",
+        "準公共托育每月友善托育補助自5000元提高為8000元",
+        "有其他兄姊者依服務類型加發，補助總額不得超過實際支付金額"
+      ],
+      "sources": [
+        "tp-s15",
+        "pa-childcare-subsidy"
+      ]
+    },
+    "tp-childcare-4": {
+      "contentKind": "record",
+      "plain": "臺北市對符合資格孕婦提供RSV疫苗補助，對符合資格嬰幼兒提供RSV長效型單株抗體補助。",
+      "phase": "2026年7月1日開始實施",
+      "facts": [
+        "疫苗對象為設籍北市低收及中低收入戶、懷孕28至36週之孕婦",
+        "抗體對象須符合第2類兒童醫療補助資格及年齡／重症風險條件，且生母未接受北市RSV疫苗公費補助"
+      ],
+      "sources": [
+        "tp-s15",
+        "pa-health-rsv"
+      ]
+    },
+    "tp-rec-welfare-1": {
+      "plain": "市長於2026年9月受訪表示，臨時托育據點由上任前4處增至45處。"
+    },
+    "tp-rec-welfare-2": {
+      "plain": "市府稱自2026年7月起，符合資格的第二胎以上家庭享公共及準公共托育月費零負擔。",
+      "facts": [
+        "申請資格、送托類型及補助上限仍依社會局規定",
+        "友善托育補助與其他補助合計不得超過實際支付金額"
+      ],
+      "sources": [
+        "tp-s21",
+        "tp-s15",
+        "pa-childcare-subsidy",
+        "pa-city-july"
+      ]
+    },
+    "tp-rec-welfare-3": {
+      "sources": [
+        "tp-s13",
+        "tp-s14",
+        "pa-senior-current"
+      ]
+    },
+    "tp-rec-sport-1": {
+      "facts": [
+        "2006年10月3日簽約、2011年開工，歷經多任市長；2015年曾下令停工",
+        "2023年取得使用執照，同年11月舉辦首場開放萬人觀賽的棒球賽"
+      ]
+    },
+    "tp-rec-sport-2": {
+      "facts": [
+        "賽前報導預計有107國、超過2.5萬名選手及隨行人員參加，不能當作賽後實際參與人數"
+      ]
+    },
+    "nt-family-6": {
+      "phase": "當選後試辦承諾",
+      "facts": [
+        "規劃每週三14時至21時辦理，對象為2至12歲兒童",
+        "家長出示當日運動中心消費證明，規劃提供2小時免費臨托"
+      ]
+    },
+    "nt-education-3": {
+      "phase": "既有措施2027年度起；另提加碼承諾",
+      "facts": [
+        "報導載市府已宣布2027年度起每年8次免費心理諮商，特殊個案最高12次",
+        "李四川承諾再提高次數，但原文未提出新數字"
+      ]
+    },
+    "tp-rec-welfare-4": {
+      "plain": "現行辦法規定，符合資格者第一名新生兒補助4萬元、第二名4.5萬元、第三名以後每名5萬元；2026年9月3日起，懷孕滿20週以上死產且符合設籍條件者，不分胎次補助4萬元。",
+      "facts": [
+        "新生兒須完成臺北市出生登記或初設戶籍登記，且申請時仍設籍臺北市。",
+        "新生兒父或母自出生或預產日前10個月至申請時應連續設籍臺北市；申請時設籍臺北市且期間在臺北、新北或基隆連續設籍者，視為符合連續設籍條件。",
+        "出生登記一般應於出生次日起60日內申請；有正當理由經核准可延至1年，初設戶籍則於出生次日起1年內申請。"
+      ],
+      "phase": "現行辦法（2026年9月3日修正施行）",
+      "contentKind": "record",
+      "sources": [
+        "tpr-s8",
+        "tpr-s9",
+        "pa-birth-current-law"
+      ]
+    },
+    "tp-rec-misc-4": {
+      "facts": [
+        "2026年度申請期間為3月1日至6月30日，逾期不受理。",
+        "已獲補助單位須在員工執行完畢後，於2027年2月17日前辦理經費核銷。",
+        "蔣萬安於11月14日政見會自述已有逾480家企業、近900名員工受惠；此為候選人於政見會的成效說法，本輪未取得逐家名冊獨立驗證。"
+      ],
+      "sources": [
+        "tpr-s10",
+        "tpr-s11",
+        "pa-workhours-current",
+        "pa-tp-mayoral-forum-20261114-cna"
+      ]
+    },
+    "tp-rec-misc-6": {
+      "plain": "2026年12月31日前完成取卵者，現行醫療性凍卵補助適用設籍臺北市、未滿41歲且癌症治療可能影響生育力的生理女性，一生一次、最高3.2萬元；2027年1月1日起預定擴大適用疾病範圍與額度。",
+      "facts": [
+        "2026年底前舊制為凍卵療程2萬元，加上4年每年3,000元保存費，合計最高3.2萬元。",
+        "2027年1月1日起新制適用設籍臺北市、25歲以上未滿41歲且因疾病或治療有生育風險者，療程6萬元、保存費1.2萬元，合計最高7.2萬元；此項為未來生效規定。",
+        "補助一生以一次為限，完成療程後6個月內申請。"
+      ],
+      "phase": "2026舊制實施中；2027年1月1日起擴大新制",
+      "contentKind": "record",
+      "sources": [
+        "tpr-s23",
+        "pa-egg-current"
+      ]
+    },
+    "nt-community-6": {
+      "plain": "李四川提出推動樹林火車站立體化及鐵路地下化，並規劃大漢溪捷運縱貫線串聯樹林與新北第二行政中心；另以大柑園科學城、蘆社大橋及快速道路串接雙北AI科技產業聚落。",
+      "facts": [
+        "中央社報導中，樹林相關主張是交通建設與AI科技產業廊帶；觀光主張屬同篇報導的蘇巧慧鶯歌行程。",
+        "本輪未查得李四川提出『整合樹林在地文化與自然資源強化觀光』的直接原文，因此移除舊敘述。"
+      ],
+      "phase": "競選政見",
+      "contentKind": "policy",
+      "sources": [
+        "pa-nt-shulin-industry"
+      ]
+    },
+    "nt-health-2": {
+      "plain": "李四川提出整合聯醫板橋院區、擴大為醫療園區；新北市既有板橋醫療園區BOT案已於2026年10月5日完成簽約，候選主張若有新增規模或服務仍須以後續文件確認。",
+      "phase": "既有BOT案已於2026年10月5日簽約；候選加碼部分屬承諾",
+      "facts": [
+        "新北市政府施政成果網記載，板橋醫療園區2026年1月至4月公告招商、5月選出最優申請人、10月5日完成簽約。",
+        "主管機關資料將該案描述為大型區域級教學醫院及婦幼專區；簽約不等於完工或營運。"
+      ],
+      "sources": [
+        "nt-s19",
+        "pa-nt-medical-current"
+      ]
+    },
+    "nt-disaster-1": {
+      "plain": "李四川主張持續強化透水保水、側溝清淤、滯洪與抽水設備；新北市水利局2026年4月資料顯示部分措施已在既有防汛工作中執行。",
+      "phase": "既有措施持續執行；加碼部分屬承諾",
+      "facts": [
+        "水利局稱868公里雨水下水道巡檢清淤同步推進，9座校園透水保水設施已完成；屬機關自述進度。",
+        "水利局稱三重高中新增3,370噸滯洪池於2026年11月13日完工，與既有槽體合計近3,800噸；屬既有市政個案。"
+      ],
+      "sources": [
+        "nt-s17",
+        "pa-nt-flood-current",
+        "pa-nt-sanchong-retention-20261118"
+      ]
+    },
+    "nt-disaster-2": {
+      "plain": "李四川主張在現有基礎上持續整合新北AI智慧防汛平台；水利局2026年4月已稱平台全面啟動，因此不是從零新建的未來承諾。",
+      "phase": "既有平台運作中；系統整合與效能優化屬承諾",
+      "facts": [
+        "水利局稱平台整合氣象雷達、CCTV、下水道水位計與主動推播，並以AI雨絲辨識協助預警。",
+        "候選主張另包括持續優化抽水站、增加下水道空間與加快排水；這些增量措施尚待後續文件。",
+        "水利局稱三重高中滯洪池已導入自動水位監測與遠端控制，可透過既有智慧防汛平台調度；屬單一場域實施紀錄。"
+      ],
+      "sources": [
+        "nt-s17",
+        "pa-nt-flood-current",
+        "pa-nt-sanchong-retention-20261118"
+      ]
+    },
+    "nt-disaster-3": {
+      "plain": "李四川承諾豪雨後立即巡檢積淹水路段、找出排水瓶頸並投入精準補強；現有市府資料可證明既有巡檢與整備，不足以證明這項未來承諾已全面完成。",
+      "phase": "災後承諾；既有巡檢機制運作中",
+      "facts": [
+        "新北水利局稱已整合先前97處積淹水點改善成效；本輪未取得逐案成效文件。"
+      ],
+      "sources": [
+        "nt-s17",
+        "pa-nt-flood-current"
+      ]
+    },
+    "tp-rec-education-2": {
+      "facts": [
+        "市府稱每餐國小87元、國中92元，每週一次精選肉排餐、每兩週一次本土漁產。",
+        "教育局9月下旬至10月初抽樣調查7,194名學生，整體滿意度68.78%，份量與溫度滿意度約63%。",
+        "上路前一度約6成學校未找到供餐廠商；民進黨議員與市長參選人沈伯洋對預算分配與準備時程有不同意見，沈伯洋另主張保留免費並開放家長自費加購，蔣萬安則不同意此做法。",
+        "2026年11月永安國小香鬆分發事件中，校方稱2公克是建議份量、不是取用上限；教育局稱另袋分發基於過敏考量，市長要求檢討流程並減輕教師負擔。此為單一學校執行情況，不代表全市午餐份量或政策成效。"
+      ],
+      "sources": [
+        "tpr-s3",
+        "tpr-s4",
+        "tpr-s5",
+        "tpr-s6",
+        "pa-tp-lunch-yongan-20261105"
+      ]
+    },
+    "nt-housing-6": {
+      "sources": [
+        "nt-s30",
+        "nt-s29",
+        "pa-nt-li-renewal-interview-20261105",
+        "pa-nt-li-interview-20261105"
+      ]
+    },
+    "nt-housing-8": {
+      "facts": [
+        "防災、滯洪設施納入都更獎勵機制",
+        "新北既有整建維護補助涵蓋立面修繕、耐震補強與增設電梯，每案最高1,500萬元；市府稱截至2026年10月申請765案、核定676案。此既有補助不等於候選人承諾的危老單一窗口已成立。"
+      ],
+      "sources": [
+        "nt-s30",
+        "nt-s29",
+        "pa-nt-old-building-repair-20261105"
+      ]
+    },
+    "nt-health-5": {
+      "sources": [
+        "nt-s19",
+        "nt-s20",
+        "pa-nt-en-chu-kong-20261026"
+      ]
+    },
+    "nt-industry-1": {
+      "sources": [
+        "nt-s24",
+        "nt-s10",
+        "nt-s23",
+        "pa-nt-li-interview-20261105",
+        "pa-nt-li-danhai-20261108",
+        "pa-nt-ai-park-sewer-bto-20261201"
+      ],
+      "facts": [
+        "四大AI基地：北士科輝達供應鏈、新店寶高、大柑園、新北國際AI+智慧園區",
+        "向蘆洲、五股、板橋、土城、新店延伸",
+        "新北市經發局2026年12月1日表示，林口新北國際AI＋智慧園區污水下水道BTO案已開工，預計2029年竣工、每日平均處理約480萬公升；ASML已取得使用執照及工廠登記並進行設備測試。此為園區個別基礎設施與招商進度，不等同整條雙AI產業廊帶已完成。"
+      ],
+      "phase": "整體廊帶屬競選承諾；新北國際AI＋智慧園區部分基礎設施已動工"
+    },
+    "nt-health-3": {
+      "sources": [
+        "nt-s19",
+        "pa-nt-li-danhai-20261108"
+      ]
+    },
+    "nt-industry-2": {
+      "sources": [
+        "nt-s2",
+        "nt-s23",
+        "pa-nt-li-danhai-20261108"
+      ]
+    },
+    "tp-rec-environment-2": {
+      "plain": "北投機廠電動公車共享充電場2025年7月2日啟用，設11個充電柱、22個充電席位；市府當日資料稱全市電動公車達886輛。",
+      "sources": [
+        "pa-tp-beitou-ebus-20250702"
+      ]
+    },
+    "nt-housing-1": {
+      "sources": [
+        "nt-s12",
+        "nt-s11",
+        "pa-nt-banqiao-tod-20261116",
+        "pa-nt-xindian-urban-renewal-20261130"
+      ],
+      "facts": [
+        "新店曦公辦都更案於2026年11月30日完成出資人簽約，後續規劃包含司法院辦公廳舍及社會住宅；此為既有個案進度，不等同未來整套政策已完成。"
+      ]
+    },
+    "nt-education-1": {
+      "sources": [
+        "nt-s4",
+        "pa-nt-ai-education-mou-20261116",
+        "pa-nt-frc-robotics-20261116",
+        "pa-nt-future-ark-20261130"
+      ],
+      "facts": [
+        "新北未來方舟計畫於2026年11月30日公布首波11校、12門AI/SEL/SDGs跨域課程；屬特定技職課程成果，不等同全市AI校園方案已全面完成。"
+      ]
+    },
+    "tp-ai-1": {
+      "facts": [
+        "約300公頃：100公頃AI產業聚落、110公頃台北中央公園、90公頃國際永續生活聚落",
+        "蔣萬安推估約200家晶片到軟體供應鏈業者參與",
+        "蔣萬安推估產值約12兆元、6.5萬個工作機會、3.5萬居住人口",
+        "中央公園約為代代木公園2倍、大安森林公園4倍",
+        "結合基隆河大直段河岸再生",
+        "市長表示條件成熟、應即刻準備，並與中央合作",
+        "交通部表示需從國家角度整體評估",
+        "115年臺北市長選舉公報未列松山機場遷移；蔣萬安11月17日稱未撤回。公報未列不等於政策已核定或已進入執行。"
+      ],
+      "sources": [
+        "tp-s4",
+        "tp-s2",
+        "pa-tp-mayor-election-bulletin-20261117",
+        "pa-tp-songshan-bulletin-response-20261117"
+      ]
+    },
+    "nt-community-4": {
+      "plain": "規劃從瑞芳火車站周邊興建直達九份的觀光纜車，並推動水金九舊坑道台車，串聯水湳洞、金瓜石與九份觀光資源。",
+      "facts": [
+        "李四川稱將在瑞芳火車站周邊尋覓合適地點規劃直達九份觀光纜車，以接駁轉乘分散車流。",
+        "水金九舊坑道台車屬未來承諾；既有資料提及過去受舊礦區土地污染與法規限制，仍需後續可行性、環評及用地文件。"
+      ],
+      "sources": [
+        "nt-s34",
+        "pa-nt-ruifang-tourism-20261118"
+      ]
+    },
+    "tp-rec-education-1": {
+      "plain": "115學年開學日（2026年8月31日）起擴大到國中，國中生用數位學生證每週兌換1瓶乳品或豆漿；臺北市教育局同日發布已正式上路。全市約28.9萬名學生受惠為市府公布數字，非本輪獨立成效驗證。",
+      "phase": "已實施",
+      "sources": [
+        "tp-s27",
+        "tp-s28",
+        "pa-tp-milk-3-0-official-20260831"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "tp-transport-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9739546?from=udn-ch1_breaknews-1-99-news",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀原文第74至80行：蔣萬安稱六線齊發正值動工高峰；文中同時區分已動工路段、萬大線一期預計完工與民汐線仍在規劃。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "c7b78901f4c99a98a4076452ccfdc01b7c492f4e4a6427df1cbdb99c2e0ea468"
+        }
+      ]
+    },
+    {
+      "id": "tp-transport-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/820556",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「萬大線第一期」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "43ebcd72e747d427f81fe5af794c5466d0d710b764aec6cee38236f4f65ecb49"
+        }
+      ]
+    },
+    {
+      "id": "tp-transport-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/820556",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「新列車優先調度」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "43ebcd72e747d427f81fe5af794c5466d0d710b764aec6cee38236f4f65ecb49"
+        }
+      ]
+    },
+    {
+      "id": "tp-transport-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9580326",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「無人自駕公車」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "719738cc5b56cc533b7194a290c808591a3065b80667965d6864b573fae42578"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=611A0C5A644508E4&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月24日市府稿：市府稱已啟動無人自駕公車計畫，預定2029年於北士科福國路段展示；這是計畫與目標，不等同已完成落地或取得營運牌照。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1874386cad0fb5fefb4649a2f487eba1e25e8483dc3da5594b6a4be115425e64"
+        }
+      ]
+    },
+    {
+      "id": "tp-transport-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610080124.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「松機舊址交通改造」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dcf2ef0948afc2cf9a4ab4a04f6fdff03702051855e4fa7240fafc7c86221a7b"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-transport-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://ebus.gov.taipei/Route/RouteSchedule?routeid=0152005400",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀大臺北公車現行班表：雙園巴士仍列內科—南軟、平日0700至1845營運，例假日停駛。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e4bfe4efb54f0ac257c3f51223da8bfc495cba55b833877521b4bbe071d12061"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-transport-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/772694",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「公館圓環改正交路口」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "4e693a3c5a49eb94302485f32bedd90e7ee51f5d13378645cb1080b99f4eddc2"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-transport-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202608300078.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「信義線東延段通車」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "edaaf5742030f9a309e50dcc60d2c2e93dbe7e5970910b4525f86949b6435eae"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-transport-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.mirrormedia.mg/story/20240226edi017",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「YouBike半小時免費」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "948be7400d801cd5691db16befec2f2a29cfb8e229d2ccecbe01f08a0608b26f"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-transport-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/828300",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「以里為單位行人友善」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1e6356ecb47884020ee1a41f60776c1934ae9b797216c63263100102eb464422"
+        },
+        {
+          "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=DCD351055DBC1BBD&sms=72544237BBE4C5F6",
+          "method": "source_pages_read",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "finding": "實際讀取臺北市交通局11月26日稿：國土管理署115年度考核中，臺北市在政策作為與實際作為獲雙優等；這是主管機關轉述考核結果，支持行人改善持續推動，但不是所有里改善均已完成的證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "71b97b1d3ff011ad1a1e6b043f2fac9567f8c3e2bc3c347a9b6b864aa7b814c0"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=EFFAB3A1BC426B61&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月30日臺北市道路交通安全會報稿：市府稱115年1至10月整體事故死傷、A1死亡及30日內死亡均低於去年同期與近三年平均；同稿亦指出中山與大安區自8月起事故逐月上升，並要求示範點增設實體防護後再視成效擴大。前述數據與因果屬市府會報說法，本輪未取得事故明細原始資料作獨立全面驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "89777ef416113755724a9c40940eca5a253694cba83bcb8397fb1e529f2da5b5"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610160099.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「公辦都更門檻降至5成」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2a7d01f4965e520d611038deb0116e66f5cb41f6e69bc39d832a53f71124a07c"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610160099.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「大街廓都更容積300%」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2a7d01f4965e520d611038deb0116e66f5cb41f6e69bc39d832a53f71124a07c"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9819370",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「15分鐘生活圈」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e1a5976df04606abe89f35d7e33ebec273cf75abe6e5ca18782681ffca8b8c27"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9819370",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「中山行政園區」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e1a5976df04606abe89f35d7e33ebec273cf75abe6e5ca18782681ffca8b8c27"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9819370",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「南港新行政中心」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e1a5976df04606abe89f35d7e33ebec273cf75abe6e5ca18782681ffca8b8c27"
+        }
+      ]
+    },
+    {
+      "id": "tp-housing-7",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.ettoday.net/news/20261016/3255981.htm",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「都更處人力擴編」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "408a53d6027e7a3adf41a218c377a5938b9d3182ec564fab2bfd8cee1ef3ccef"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202611140178.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取中央社11月14日政見會報導：候選人稱明年增加105名人力以擴充都更審查與整合量能；報導只能證實承諾被提出，不能證實編制、預算或人員已到位。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "27d9627b28b48ffbc58f6965db375194e1465ec2ac3762bd3f56f7424dd41e9d"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-housing-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "official_single_public_urban_renewal_tender_progress_only_not_citywide_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9819370",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「都更與電梯案量」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e1a5976df04606abe89f35d7e33ebec273cf75abe6e5ca18782681ffca8b8c27"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=6E9809464E44529D&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "都發局原文確認中正臨沂映華案公告招商與說明會時程；市有地比例及全市案件數為機關說法，不能當作獨立全面成效驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "f615920e81aa16580fcb2993e4891375f1ac03a0aa351b7f964fd31fd8d39f86"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-housing-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7241/9599970",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「老宅加裝電梯補助加碼」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "9712407913fa7ec32a96aee78afe59e238ffe780b821a8c7b1faa8f5fb551ba1"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-housing-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9214132",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「南港機廠社宅完工入住」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1c65c1d2133485857060d2a5bda8b049c52471f3ec563a8153452fcaeaf40a72"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610080124.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「松機遷移建AI園區」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dcf2ef0948afc2cf9a4ab4a04f6fdff03702051855e4fa7240fafc7c86221a7b"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/03%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E8%87%BA%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際逐頁核對115年臺北市長選舉公報：蔣萬安政見欄未列松山機場遷移；公報未列本身不能證明政策撤回或已核定。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "38a0ab1d573283f1906ddab4519aa7d3e90176f340a37d91237bcaf99afb3698"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202611170124.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "中央社11月17日報導引述蔣萬安稱，松機遷移已在記者會、議會專案報告及行政院等場合說明，並未撤回；同篇載沈伯洋質疑。這是各方公開說法，不是中央核定或執行文件。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1c68ce9fd4c190829e8f94d094b5b4b54d9c18a1123e2e70e7bddb03d2063ee3"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610080124.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「解除限高帶動更新」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dcf2ef0948afc2cf9a4ab4a04f6fdff03702051855e4fa7240fafc7c86221a7b"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610120220.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「松機遷移配套」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73db71c098c138522a5ca5d433c59d0b8c354610a23127aa8184655198d48aed"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610120220.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「松南營區招商」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73db71c098c138522a5ca5d433c59d0b8c354610a23127aa8184655198d48aed"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-5",
+      "city": "taipei",
+      "status": "needs_followup",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪重讀市府北士科、建照掛件、都審與供電規劃原文，並搜尋最近24小時更新；截至查核時間仍未取得建照或雜項執照已核發、總部建築工程已施工的正式文件。11月13日地政局稿仍僅稱建照已掛件，地下連續壁須待都審委員會通過並核發雜項執照後方可施工；11月24日市府稿則列2030年營運與分期規劃，因此保留舊內容與needs_followup。",
+      "verification_scope": "official_planning_and_application_progress_only_no_issued_permit_or_construction_proof",
+      "evidence": [
+        {
+          "url": "https://sec.gov.taipei/News_Content.aspx?n=49B4C3242CB7658C&s=3A9B1A21EF246ABF&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取市府回應：2026-03-12完成專案設定地上權登記；內容不等於建築工程已動工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1087e46522c8fffbbd51ff2fde48fc92742fca28b1ca35bdee495bae2de5915b"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/afe/202605270384.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取台電方案：永久設施工期約6至7年並同步推動臨時變電所；黃仁勳當時僅稱預計2026年底動工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5e3364aa6b6c2ef35f755efc9486c7e2d92712baf3f9e751025e549ee1c7061f"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=287E90CBA9A80ED6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取市府2026-09-14總質詢稿：輝達投資計畫與建築設計仍待完備，建照僅為預先掛件，後續都市設計與審議仍在進行；不等於建照核發或已開工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a50f2117b6ce0bdcd1fad80c8626c7b78891bfbd781ab41ec83a18b9906024a4"
+        },
+        {
+          "url": "https://jc.land.gov.taipei/News_Content.aspx?n=6FA626E62FEDAA75&s=399C8CF37DD8B114&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取市府11月13日稿：建照7月15日掛件；地下連續壁11月5日僅通過都審幹事會，仍待委員會審議及雜項執照後方可施工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "f770d8f1d5342e69e1168e3ad9111fb6652dab897e61f95c23212025ddacb63a"
+        },
+        {
+          "url": "https://land.gov.taipei/News_Content.aspx?n=0ABE9F8A3E5B75C2&s=399C8CF37DD8B114&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取市府11月13日稿：建照7月15日掛件；地下連續壁11月5日僅通過都審幹事會，仍待委員會審議及雜項執照後方可施工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "26a4da99acbf680aaa77c290848227c38ea1905b470183eadde2c7c5c294c659"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=611A0C5A644508E4&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月24日市府稿：輝達海外企業總部預計2030年營運，供電、交通與自駕實證均分期規劃；原文未載建照或雜項執照已核發，也未證明總部建築工程已施工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1874386cad0fb5fefb4649a2f487eba1e25e8483dc3da5594b6a4be115425e64"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-6",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-09-03/1057562",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「南軟內科北士科廊帶」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "474307b147d4bc82f54c9eadd48dbbf2eb1823c7b74c1d179732c583a8fb3ce2"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=611A0C5A644508E4&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月24日市府稿：北士科後續招商稱將串聯南港、內湖產業資源；支持科技廊帶仍屬持續推進的政策方向，不等同產業效益已全面實現。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1874386cad0fb5fefb4649a2f487eba1e25e8483dc3da5594b6a4be115425e64"
+        }
+      ]
+    },
+    {
+      "id": "tp-ai-7",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=37621CB498C33429&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取市府論壇稿：市府稱編列5年10億元競爭型預算，鼓勵各局處提出AI創新應用。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "372a97e6aaa27a5199c6fe3890479e6e8b0d3a9a65844aff63afa7d88f1734e8"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=3A9B1A21EF246ABF",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀北市府澄清原文：輝達進駐北士科T17、T18案依地上權與都市計畫程序推進；僅據此確認落腳與程序，不延伸宣稱已開工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "8ca8a681ea8f8df2875822704badd4ac1286cfb549055de1185485a34b3ca916"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=B59FFD712F7C58AC",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取1999發布稿：研考會稱AI輔助將查詢時間由20秒降至2秒；此為市府成效說法，非獨立效能驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3efb54a271c4c752f52d89de143d16d075987e798eb0a0dd284d554d05f836e9"
+        }
+      ]
+    },
+    {
+      "id": "tp-childcare-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/801527",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「校校有公托」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73f2b04a91b60c1e7cc00c864cb4e1ac88dcfc73d9353be84e4b9b4914e28226"
+        }
+      ]
+    },
+    {
+      "id": "tp-childcare-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/801527",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「8小時免費臨托券」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73f2b04a91b60c1e7cc00c864cb4e1ac88dcfc73d9353be84e4b9b4914e28226"
+        }
+      ]
+    },
+    {
+      "id": "tp-childcare-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/801527",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「托育補助加碼」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73f2b04a91b60c1e7cc00c864cb4e1ac88dcfc73d9353be84e4b9b4914e28226"
+        }
+      ]
+    },
+    {
+      "id": "tp-childcare-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/801527",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「RSV疫苗補助」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "73f2b04a91b60c1e7cc00c864cb4e1ac88dcfc73d9353be84e4b9b4914e28226"
+        }
+      ]
+    },
+    {
+      "id": "tp-childcare-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202603200066.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「雙北育兒合作」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "f197ff32865e5b71ff28b8e2437b0e8c3007f3bfe03915c9aa12280356d2f7b0"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-welfare-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://whdo.gov.taipei/News_Content.aspx?n=16B2CB1B675D53DF&s=2BDF8AD4A23E0F32&sms=EF042250E10B7F6C",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀市府區公所政策頁第388至402行：公托量能持續擴充、臨托據點增設並有8小時免費臨托券；屬市府執行說明，非獨立成效驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "026bba12bd5d26ce32a3aa19b645c1c2cd2bc4c2c1506dccad7162106aa1a873"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-welfare-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://whdo.gov.taipei/News_Content.aspx?n=16B2CB1B675D53DF&s=1218C6E8D2DA266E&sms=EF042250E10B7F6C",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀市府區公所政策頁第370至380行：115年7月起第二胎以上公共及準公共托育月費零負擔，8小時免費臨托券為預計9月推出。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "981098224df9b3f282a2e6cd286eeb348a66c1a0ff7c3f145dc8bde64aa304e3"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-welfare-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL081869",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取第3、4、7條：確認設籍條件、申請期限、各胎次金額及死產補助；修正日期為2026-09-03。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "44c6e529881167bd921fcf280de0173e27dac166e193ba8ad045df9178ba9083"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://bola.gov.taipei/News_Content.aspx?n=43965B542D565B91&s=F16E42CDF16B98B9&sms=DCBBE05FAB91EBA0",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取申請與核銷段落：申請期2026-03-01至06-30，已核准單位核銷截止2027-02-17。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1adb498edf6b55b02e34c8b08170b2d57d71d5234d10ace8362680d78c18a4cc"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202611140178.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取中央社11月14日政見會報導：候選人自述育兒減少工時不減薪已有逾480家企業、近900名員工受惠；本輪未取得逐家或逐人名冊，故明確歸屬發言者。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "27d9627b28b48ffbc58f6965db375194e1465ec2ac3762bd3f56f7424dd41e9d"
+        }
+      ]
+    },
+    {
+      "id": "tp-education-1",
+      "city": "taipei",
+      "status": "needs_followup",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪重讀AI教育白皮書、教育局新聞稿與可取得工作報告；一份舊PDF下載連結仍回傳404，但同項其他教育局工作報告與現行稿件可讀。現有資料只支持分年度建置目標、國小三年級以上班級及低年級擴充進度，未提供國小至高中職每間教室的全市逐校建置與驗收清冊，因此保留舊內容與needs_followup。",
+      "verification_scope": "available_school_case_pages_only_citywide_inventory_and_acceptance_document_unavailable",
+      "evidence": [
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=B469C4B80810E020&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取白皮書發布稿：92億元為四年規劃，教室螢幕為預定於當年暑假完成的目標。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "0ddc7d9693fe0403df2d1b8d2d2f2ea6a994abcd6be302e9df34d2b7a24e4e8f"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=F5BEC815EAB019CD&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取2026-11-03教育局稿：11月4日起辦4場100人研習，預期產出10套課程包及5種以上AI助理；未提供螢幕全數驗收證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "16df372cc6525efe72fe3693a7e0863806992945f6fe0344b811caeaad33fd2f"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=839C6FC197CAEF71&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "教育局11月5日稿列出AI平台、課程教材、教學載具、網路、場域與師資培力，並預告11月12日至15日展覽；未提供全市智慧大螢幕逐校驗收或完成證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "74fbfcfa1c8f2a18a70398c6cd061c9575f894b2d8145e672fdadbbee225bd7e"
+        },
+        {
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTQtN%2BaVmeiCsuWxgOitsOacg%2BW3peS9nOWgseWRiijlrprnqL8pLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzQyL3JlbGZpbGUvMTY2MDUvOTU1NTAxNC81NTVlZmIyMC0wZmM1LTRlNjUtODFiYi1kNzY0ZjE1YTZlZDAucGRm",
+          "read_at": "2026-11-30T08:22:33+08:00",
+          "accessed_at": "2026-11-30T08:22:33+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取教育局工作報告：112學年度已達國小三年級以上班級100%設置，114年汰換167臺，另完成國小二年級及資源班616臺；該資料仍不足以證明國小至高中職每間教室均已完成驗收。 本輪於2026-11-30實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。"
+        },
+        {
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTQtNuaVmeiCsuWxgOitsOacg%2BW3peS9nOWgseWRiijlrprnqL8pLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzQyL3JlbGZpbGUvMTY2MDUvOTQ3NzgyOC8wYzYwMWU2OS1mNzVlLTQ2ZGYtYmIxYy03ZTA5NDRiNmY4NzYucGRm",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取教育局工作報告第962至963行：114年完成國小二年級與資源班，115年接續完成國小一年級，文字是預定工作與目標，並非全市逐校驗收清冊；因此不能據此宣稱已全面完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2ee6efc552a65e1a53c44e860618657fbf7832c5425ed7cd8190fa0aa2b30d4a"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=611A0C5A644508E4&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月24日市府稿：人才面向僅說明AI教育白皮書方向、洲美校園籌備處與北士科教育聯盟，未提供全市智慧大螢幕逐校建置或驗收清冊。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1874386cad0fb5fefb4649a2f487eba1e25e8483dc3da5594b6a4be115425e64"
+        },
+        {
+          "url": "https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&s=210206BB07E8066B&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "教育局11月25日稿證實已發布國中小機器人微課程手冊，並啟動116年度新科技深耕計畫，每校最高補助30萬元；該稿說明教材與補助計畫，不是全市智慧大螢幕逐校建置或驗收證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "500c2e01628f13a1835f2cf806a66c9b215b62f7851d2529c83161b910f62f2e"
+        },
+        {
+          "url": "https://www.doe.gov.taipei/News_Content.aspx?n=B3DDF0458F0FFC11&s=210206BB07E8066B&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "教育局11月25日稿證實已發布國中小機器人微課程手冊，並啟動116年度新科技深耕計畫，每校最高補助30萬元；該稿說明教材與補助計畫，不是全市智慧大螢幕逐校建置或驗收證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "500c2e01628f13a1835f2cf806a66c9b215b62f7851d2529c83161b910f62f2e"
+        }
+      ]
+    },
+    {
+      "id": "tp-education-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9605903",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「北士科AI教育中心」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e738280fa6025bbdc5ecd71a20cda65e9280ad77d69303966707c9a4fabc840f"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-education-1",
+      "city": "taipei",
+      "status": "verified_updated",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪重讀既有資料，原媒體頁阻擋自動存取；另實際開啟臺北市教育局2026年8月31日原始發布，確認「鮮奶週報－生生喝鮮奶3.0」自開學日擴大至國中並已正式上路。僅補強官方實施來源，政策內容與已實施判讀不變。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.taiwannews.com.tw/zh/news/6413735",
+          "read_at": "2026-12-02T08:38:59+08:00",
+          "accessed_at": "2026-12-02T08:38:59+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「生生喝鮮奶擴大至國中」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-02實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀。",
+          "body_sha256": "4ae41afdaa7363fd16bbbc9216a8475583630586d5e0656829a92e9c19f10ae6"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=EA1F6FCB55E59DB4",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取臺北市教育局115年8月31日新聞稿：生生喝鮮奶3.0於開學日正式上路，擴大至國中學生；該稿證實政策已實施，不把預估受惠人數當作獨立成效驗證。"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-education-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=DDB72DE829B21EEE&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀市府原文第722至730行：115學年度開學日起國中小營養午餐全面免費，並承諾持續把關品質。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "52d1934144de4204c5ec7d420319bdb33f3fb25e83ff6ed90f8cf5e9a86de6e3"
+        }
+      ]
+    },
+    {
+      "id": "tp-senior-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&s=46D4D10F0CDEAB53&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀社會局原文：敬老愛心卡用途持續擴大，包含醫療、休閒與交通；與後續規劃分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "87d29e9965cf9e071c9d1df5ef2a719d996aa007750100a8f2fbb4708a553416"
+        }
+      ]
+    },
+    {
+      "id": "tp-senior-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&s=46D4D10F0CDEAB53&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀社會局原文：115年7月起每月點數加碼至600點並擴大交通用途；已上路內容與後續規劃分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "87d29e9965cf9e071c9d1df5ef2a719d996aa007750100a8f2fbb4708a553416"
+        }
+      ]
+    },
+    {
+      "id": "tp-senior-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&s=46D4D10F0CDEAB53&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀社會局原文：二代卡及點數累計制仍列為118年完成換發之規劃，不當作已實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "87d29e9965cf9e071c9d1df5ef2a719d996aa007750100a8f2fbb4708a553416"
+        }
+      ]
+    },
+    {
+      "id": "tp-senior-4",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-09-03/1057562",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「照顧孩子長輩三年計畫」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "474307b147d4bc82f54c9eadd48dbbf2eb1823c7b74c1d179732c583a8fb3ce2"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-welfare-3",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&s=46D4D10F0CDEAB53&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀社會局原文：敬老愛心卡每月點數自115年7月起加碼至600點；屬現行資格與用途說明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "87d29e9965cf9e071c9d1df5ef2a719d996aa007750100a8f2fbb4708a553416"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-welfare-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&s=D2D367F6D828744D&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取社會局原文：2023年6月搬遷廣慈園區，日照量能由24人增至120人並試辦3床夜間喘息。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b8f883b5c31c762ae0eac782a5815b91067f13d703b44a79cc21c36ea2b1321e"
+        }
+      ]
+    },
+    {
+      "id": "tp-sports-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.pts.org.tw/article/822493",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「12強賽在台北」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "eb991d5215d696c30f0d50deaa49588e752b408e0aafa0ec25df19f5992d20da"
+        }
+      ]
+    },
+    {
+      "id": "tp-sports-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202610160123.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「奧運最終資格賽」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "79903f624211603f735496949422de4aae6834801f41f3c004cc5848c4f96a2d"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-sport-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202610160123.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「大巨蛋啟用」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "79903f624211603f735496949422de4aae6834801f41f3c004cc5848c4f96a2d"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-sport-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6672363",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「雙北世界壯年運動會」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "25d1bab015c34d237b418a654c3e982203ded3df90aa745c8446cd978c3882f6"
+        }
+      ]
+    },
+    {
+      "id": "tp-youth-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://youth.gov.taipei/announcement/news/3f5df8e6-00ad-49d7-bc0b-f177a3736f94",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取青年局原文：2026年海外實習擴至4國16城市及17個合作機構，領域包含AI與農業育種等。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b35f6f83db0d0f157c89adbefdeb0e2637feca04cc133ab96bfedbd620f1d11b"
+        }
+      ]
+    },
+    {
+      "id": "tp-youth-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "official_event_and_support_measures_only_survey_count_is_city_claim_not_independent_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://youth.gov.taipei/announcement/news/3e24fea3-36c6-4698-abdb-d7e9beca61b1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取青年局回應：列出創業活動補助、市集與貸款利息補貼等既有措施；成效數字為機關自述。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "76ea00ff14ebc5956a6d9916bf4cb064862e896c6b6b93b5e9fb77de27d6cf86"
+        },
+        {
+          "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=763DA6DA82567A1E&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "產業局原文列出臺北館20家新創及既有扶植措施；755家AI關聯企業為市府委託調查說法，不能擴張解讀為獨立驗證成效。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1015afd34febb681362f1d14e60fc609953dda214932f4db245a3dbc43f26559"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://youth.gov.taipei/announcement/news/489ee33b-5995-4aa4-a625-2ae796847b16",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取青年局三週年資料：青年局於2024年6月1日成立，業務涵蓋國際交流、公共參與與職涯發展。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2390f4bd00102e324d9e467421d25f30c8ae48e1bfef40414685426b974196ce"
+        }
+      ]
+    },
+    {
+      "id": "tp-health-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.businesstoday.com.tw/article/category/183027/post/202608270003/",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「吸菸區整體規劃」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2a33c525024db0ecbaff0a924a0680e0a8a1d6b3f26c00439df24f114d9a963e"
+        }
+      ]
+    },
+    {
+      "id": "tp-health-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.tvbs.com.tw/politics/3168122?from=politics_extend",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「校園午餐食材把關」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a6624e3e69230bbe028f9e2205dd1c0c7460b1b073356237a3e6d3e5ab1c6c43"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-6",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://health.gov.taipei/cp.aspx?n=B9E2BC16F7EB04A3",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取補助須知：確認2026年底前癌症適用的3.2萬元舊制，以及2027-01-01起疾病範圍與7.2萬元新制。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "eee64e4b0b907fdac451911994ccd8365e1a05982f132f32e9031c37f28a892c"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-environment-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9236427",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「家戶廚餘收運改制」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "9a0f0ad0a114df9f1f61551ea538ecd79e48b9ce1f0c542bd8c814f94fcbb59a"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-environment-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://dot.gov.taipei/News_Content.aspx?n=D739A9F6B5C0AB95&s=D2699F50C3D7D37E&sms=72544237BBE4C5F6",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "官方原文載明場域2025年7月2日啟用，設11個充電柱、22個充電席位，並稱當日全市電動公車達886輛；支持啟用事實與數量更正，不延伸為減碳成效驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "f51ac4093ac7d6e2c54fde4ffa5eb6ddf659ccb12d0e740a39a5aec1f80d69a5"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-culture-1",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://n.yam.com/Article/20250701345124",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「成立北捷遊憩公司」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "54cb249d2d791320fd25f49bdefba035336409aadafed9ab858b6ac62b7fd852"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-culture-2",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://news.tvbs.com.tw/politics/2390373",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「動物園門票調整」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "0158227bd17f665c76c03a49235821307da867582065296b01e6868cd5891fd0"
+        }
+      ]
+    },
+    {
+      "id": "tp-rec-misc-5",
+      "city": "taipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7323/9267717",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「智慧災害應變平台上線」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "4a2cc96f4cc4a5528ff315ea8437fd2d401d2a0d4ea8dc99915cbf733afaa8b7"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6865278",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「汐東線加速南延」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5fa72b5cd279cb602eebc0be467ec4596bba810722d48ff05acf988aa51c12bb"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6865278",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「大漢溪捷運縱貫線」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5fa72b5cd279cb602eebc0be467ec4596bba810722d48ff05acf988aa51c12bb"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9653165",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「淡北快線」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "8960a106e4036adeb27d9e07522979995efe292e2131796acbd20d886e70f91d"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6865278",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「蘆社大橋與跨河輕軌」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5fa72b5cd279cb602eebc0be467ec4596bba810722d48ff05acf988aa51c12bb"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6865278",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「中和光復線南北延伸」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5fa72b5cd279cb602eebc0be467ec4596bba810722d48ff05acf988aa51c12bb"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6865278",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「深坑輕軌延伸石碇」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5fa72b5cd279cb602eebc0be467ec4596bba810722d48ff05acf988aa51c12bb"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-7",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202610030114.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「林口與八里輕軌」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "06b5dca94efb1e85659e37a0cc5243dce53eaef354c9739566ecd4023274258a"
+        }
+      ]
+    },
+    {
+      "id": "nt-transport-8",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9653165",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「樹林鐵路地下化」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "8960a106e4036adeb27d9e07522979995efe292e2131796acbd20d886e70f91d"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://money.udn.com/money/amp/story/5621/9748277",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「捷運場站整合開發」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dd8cb72fb35e69b79857a5b2bea77e27310211d251c5cc62b0a0abb8d5f98e2c"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4b7d6c26c20d119ab3&id=e8ca970cde5c00e1",
+          "method": "source_pages_read",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "finding": "新北捷運工程局原文記載板橋站捷運開發案11月16日動工、全市37處場站開發中13處已招商，本案預計2031年完工；僅支持既有市府TOD個案與規劃，不證明候選人完整未來政見已實現。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "0ef001e975d7a2e95252e866d9a87a9bf308bb7a6d48f275d1525745cfb21573"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=903eb1f3d7274c7f281ed7a2f5531c05&id=e8ca970cde5c00e1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月30日新北市都更處稿：新店曦公辦都更案完成出資人簽約，基地約2,408坪，後續規劃司法院辦公廳舍、社會住宅與公共環境改善；此為既有市政個案進度，不等同新任市長整套捷運場站開發承諾已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "9b47cfcb01f3126ab148bc9c5e311e84464e2ff2dde83a2724f1aa3d4ce03338"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://money.udn.com/money/amp/story/5621/9748277",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「開發案社宅回饋」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dd8cb72fb35e69b79857a5b2bea77e27310211d251c5cc62b0a0abb8d5f98e2c"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://money.udn.com/money/amp/story/5621/9748277",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「企業興辦勞工宅」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dd8cb72fb35e69b79857a5b2bea77e27310211d251c5cc62b0a0abb8d5f98e2c"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://money.udn.com/money/amp/story/5621/9748277",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「婚育家庭社宅延住」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dd8cb72fb35e69b79857a5b2bea77e27310211d251c5cc62b0a0abb8d5f98e2c"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://money.udn.com/money/amp/story/5621/9748277",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「高齡友善社宅」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "dd8cb72fb35e69b79857a5b2bea77e27310211d251c5cc62b0a0abb8d5f98e2c"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202608190134.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「府級都更推動委員會」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "28c2451bd9352b892418a86daf41fceb92edb71f8994bcc239efdfb83c7887d4"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-7",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.uro.ntpc.gov.tw/PageService/Deliberate",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際重讀新北市都更處現行專區：跨街廓都市更新容積調派專案計畫仍列114年7月1日修正版及生效公告。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1258baacc3593c4e8981a84c623a724dd218ccd81f06d9466cd42b797a3ea22c"
+        }
+      ]
+    },
+    {
+      "id": "nt-housing-8",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202608190134.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「危老單一窗口」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "28c2451bd9352b892418a86daf41fceb92edb71f8994bcc239efdfb83c7887d4"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9389587",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「校校有公托」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "f72f78e15bd02d989a0e99be52a470f69b8ddc5a99a246068ad47e8a37fbf647"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9641070",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「好孕專車延長」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e787f2fb58f10c66b81ca02a78f6d0f8aa1909ea426f035ced02530b976cd2ce"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9655393",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「產前篩檢加碼」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d8c79d24f2e03dc8d57a6f106ad6802b86e02e43db6e7e99534156e09a01c318"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9655393",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「解凍卵補助提高」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d8c79d24f2e03dc8d57a6f106ad6802b86e02e43db6e7e99534156e09a01c318"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9655393",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「高風險孕產與孕期心理」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d8c79d24f2e03dc8d57a6f106ad6802b86e02e43db6e7e99534156e09a01c318"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9641070",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「運動中心免費臨托」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e787f2fb58f10c66b81ca02a78f6d0f8aa1909ea426f035ced02530b976cd2ce"
+        }
+      ]
+    },
+    {
+      "id": "nt-family-7",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9641070",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「親子成長館與玩水設施」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "e787f2fb58f10c66b81ca02a78f6d0f8aa1909ea426f035ced02530b976cd2ce"
+        }
+      ]
+    },
+    {
+      "id": "nt-elderly-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610050261.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「敬老卡悠遊卡化」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a568a5be342bbe812fb43ea76b0e5b7ada30ca8607fab3858c61737da948942f"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-elderly-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-10-09/1064616",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「高齡安心六大檢查」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1a1edbab59768bacb5db386e75fe59a8d99734a8ca6670ac63cb785ae7cc1c4a"
+        }
+      ]
+    },
+    {
+      "id": "nt-elderly-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-10-09/1064616",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「AI主動發掘高齡風險」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1a1edbab59768bacb5db386e75fe59a8d99734a8ca6670ac63cb785ae7cc1c4a"
+        }
+      ]
+    },
+    {
+      "id": "nt-elderly-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-10-09/1064616",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「新北銀髮人才中心」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "1a1edbab59768bacb5db386e75fe59a8d99734a8ca6670ac63cb785ae7cc1c4a"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9626687",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「蘆洲醫院」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d490797c807f9a3ba15748f6439f01a896739af31807800d26e65852bfb12a72"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9626687",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「板橋醫療園區」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d490797c807f9a3ba15748f6439f01a896739af31807800d26e65852bfb12a72"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9626687",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「淡海醫院與高齡照護」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d490797c807f9a3ba15748f6439f01a896739af31807800d26e65852bfb12a72"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9626687",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「土城醫療園區擴大」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d490797c807f9a3ba15748f6439f01a896739af31807800d26e65852bfb12a72"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9626687",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「恩主公醫院擴建」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d490797c807f9a3ba15748f6439f01a896739af31807800d26e65852bfb12a72"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7266/9628670",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「兒少護牙」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b9ac2bc2c1b06bdc08e4237b3780ce73a77f565abed993490495d533b01209fc"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-7",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7266/9628670",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「產婦與弱勢長者護牙」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b9ac2bc2c1b06bdc08e4237b3780ce73a77f565abed993490495d533b01209fc"
+        }
+      ]
+    },
+    {
+      "id": "nt-health-8",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/7266/9628670",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「失能失智口腔照護」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b9ac2bc2c1b06bdc08e4237b3780ce73a77f565abed993490495d533b01209fc"
+        }
+      ]
+    },
+    {
+      "id": "nt-education-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9602986",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「AI校園」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d5316c0381c97d3b65afa4294344a5bdd811e4a38a96bd4b75c843e73cd2b7b7"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4bb588fe7d5c0917fe&id=e8ca970cde5c00e1",
+          "method": "source_pages_read",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "finding": "新北教育局原文記載與國北教大成立AI教育學術辦公室，並稱現有1萬組AI帳號及逾1,000個AI智慧秘書；這是現行行政措施與成果說法，不是候選人未來方案的全面完成證明。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "02d072a3a30974d45bd6f81afb3ea7ac3838c8d3e816b888b15cbbdb535d73a1"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=a819f50f3bb5ee4b086f6673e07a64a8&id=e8ca970cde5c00e1",
+          "method": "source_pages_read",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "finding": "新北教育局原文記載安康高中FRC科技人才中心揭牌，並稱8年投入逾2億元、培育逾1,200名學生；這可補充既有機器人教育進度，但不證明全市校園AI環境或教師工具補助均已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "5a01ff74cbf58336b814470de5ff42a2cb221e1842f3984b74ae9d333bfc689d"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=903eb1f3d7274c7f6f093e4c274fb084&id=e8ca970cde5c00e1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月30日新北市教育局稿：未來方舟首波由11校研發12門課程，結合AI、SEL與SDGs；此為技職跨域課程成果，不足以證明候選人所提全市AI校園、教師工具補助與生生有AI學伴已全面完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "cea57f4cf81f84d43cfdafc272a90fb148333e986228683e6185ce35cd249d3e"
+        }
+      ]
+    },
+    {
+      "id": "nt-education-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9602986",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「小班教學再降」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d5316c0381c97d3b65afa4294344a5bdd811e4a38a96bd4b75c843e73cd2b7b7"
+        }
+      ]
+    },
+    {
+      "id": "nt-education-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9602986",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「教師心理支持」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "d5316c0381c97d3b65afa4294344a5bdd811e4a38a96bd4b75c843e73cd2b7b7"
+        }
+      ]
+    },
+    {
+      "id": "nt-education-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202610030114.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「八里國中遷校」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "06b5dca94efb1e85659e37a0cc5243dce53eaef354c9739566ecd4023274258a"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6854480",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「雙AI產業廊帶」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2aaa96a7793aed3c65bff81e0399c1c06c66d72cece728d2447c5e49857e733a"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        },
+        {
+          "url": "https://www.economic.ntpc.gov.tw/Api/News/Page?id=8343",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取新北市經發局12月1日原始稿：新北國際AI＋智慧園區污水下水道BTO案已開工，預計2029年竣工、每日平均處理約480萬公升；ASML已取得使用執照及工廠登記並進行設備測試。這是園區個別基礎設施與招商進度，不證明整條雙AI產業廊帶已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "082007336d371cb501f1a1dc8467a3d720e0fc61ebe24cd759f9819fc39b2bd1"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9653165",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「淡海科學城」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "8960a106e4036adeb27d9e07522979995efe292e2131796acbd20d886e70f91d"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6854480",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「產業專區倍增」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2aaa96a7793aed3c65bff81e0399c1c06c66d72cece728d2447c5e49857e733a"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202609270167.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「新店寶高園區二期」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "50330e279ae7cf7deb29d422737d6345ecc2691ab40eb9c65b6a8422bb96cf3f"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.nownews.com/news/6854480",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「無人機與AI電競」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "2aaa96a7793aed3c65bff81e0399c1c06c66d72cece728d2447c5e49857e733a"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9653165",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「新北巨蛋城與小巨蛋」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "8960a106e4036adeb27d9e07522979995efe292e2131796acbd20d886e70f91d"
+        },
+        {
+          "url": "https://news.pts.org.tw/article/835583",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取11月13日新北市長公辦政見會報導：李四川重申都更、AI產業廊帶、淡海科學城、汐東線、深坑輕軌、蘆社大橋、板橋小巨蛋及敬老卡等主張；均屬競選承諾，不等同已核准、開工或實施。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "3b8f0cb7936d1b29ea83b62ea2474c9dd1debec029ba7fb63d73bb4862cba0ec"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-7",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9661847",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「青創貸款提高」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "fcd1760830a0bd021340582c2b3620e128b61fc3af7ec9c3ae8d2c6103dea39b"
+        }
+      ]
+    },
+    {
+      "id": "nt-industry-8",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202608050318.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「農業輔導與品牌」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "9739de7dd7472bcbcf1f1e2ca4c69b563cb40755462075e4f83ffc8cc1a1e42a"
+        }
+      ]
+    },
+    {
+      "id": "nt-disaster-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "official_completed_school_retention_projects_only_not_candidate_future_commitment_completion",
+      "evidence": [
+        {
+          "url": "https://udn.com/vote2026/story/124652/9593451",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取候選主張：三道防線分為平時整備、災中AI應變及災後精準補強，屬持續強化承諾。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a88ce25caef70050f120485f8cf2e66bdea8e5f6b4d6f3e48c8a06c046990563"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=ecd3afb3783f895503bdfe0b97020770&id=e8ca970cde5c00e1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "新北市水利局11月18日原文確認三重高中3,370噸新滯洪池於11月13日完工，與既有槽體合計近3,800噸，並導入水位監測、遠端控制及智慧防汛平台調度；此為既有市政個案，不等同候選人未來加碼承諾已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "7980f57860a26c46b96638177b0c50ebb4f0bd0788a54dc6f99e7541a4ff2cdf"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=c9c79c875d18c4465a23d810a1f54c03&id=e8ca970cde5c00e1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "新北市水利局原文確認花僑高中新增4,043噸滯洪空間並於10月14日完工；全市校園設施數與總量為機關自述，非獨立成效驗證。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "81328e8079ec60b016cfa0b9c924d7bb53ee656bcaa1781a6b039fc3c2a12e24"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=59231895408a30303e1f1efa2447cf16&id=e8ca970cde5c00e1",
+          "method": "source_pages_read",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "finding": "實際讀取新北市水利局2026-11-23說明：透水保水自治條例自2016年施行，114年度裁罰16次、41萬元，違反維護義務最高可罰10萬元並按次處罰。此頁證實現行自治條例與執法脈絡，不等於候選人提出的未來防災政策已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "0fa72a9514ee1a1afbc073f3bf70836fe0bb77471963bcace3dcb3ffb7298c9d"
+        }
+      ]
+    },
+    {
+      "id": "nt-disaster-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/vote2026/story/124652/9593451",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取候選主張：三道防線分為平時整備、災中AI應變及災後精準補強，屬持續強化承諾。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a88ce25caef70050f120485f8cf2e66bdea8e5f6b4d6f3e48c8a06c046990563"
+        },
+        {
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=ecd3afb3783f895503bdfe0b97020770&id=e8ca970cde5c00e1",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "新北市水利局11月18日原文確認三重高中3,370噸新滯洪池於11月13日完工，與既有槽體合計近3,800噸，並導入水位監測、遠端控制及智慧防汛平台調度；此為既有市政個案，不等同候選人未來加碼承諾已完成。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "7980f57860a26c46b96638177b0c50ebb4f0bd0788a54dc6f99e7541a4ff2cdf"
+        }
+      ]
+    },
+    {
+      "id": "nt-disaster-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/vote2026/story/124652/9593451",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取候選主張：三道防線分為平時整備、災中AI應變及災後精準補強，屬持續強化承諾。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "a88ce25caef70050f120485f8cf2e66bdea8e5f6b4d6f3e48c8a06c046990563"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-1",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202606270179.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「原住民住宅與文化園區」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "4b6e81f75f4d56f7463ad852282c3d51abf680d89f5e3e8b896c15514d14eb7a"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-2",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aloc/202606270179.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「原住民傳統運動」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "4b6e81f75f4d56f7463ad852282c3d51abf680d89f5e3e8b896c15514d14eb7a"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-3",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9570752",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「客家政見」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "9e9ef1bb7bf44235a0bdc51aee8475b4ea5e8376990d415cd3639305a3b1aa0f"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-4",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://newtalk.tw/news/view/2026-06-21/1042463",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「水湳洞金瓜石台車」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "47370cc8b815b7061334505f710d84f3634c954e5338eb1309b09178b7ff2805"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202611180298.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "中央社11月18日報導直接引述李四川：在瑞芳火車站周邊尋覓地點規劃直達九份觀光纜車，並推動水金九舊坑道台車；文中未證明可行性審查、核定或施工。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "65db6de802d4c5586f7f1b90d528fe2d3219f2cbc77b454cdceccc8f57a20c3f"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-5",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://udn.com/news/story/124652/9515797",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "核對「無菸害商圈」對應原文；發布或引述與實施成果分開判讀。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "787e301e9ecfea2b5438c3e7ba61b5bfa3403480011374404bfb6cef6b74239c"
+        }
+      ]
+    },
+    {
+      "id": "nt-community-6",
+      "city": "newtaipei",
+      "status": "verified_unchanged",
+      "checked_at": "2026-12-03T08:52:51+08:00",
+      "note": "本輪於2026-12-03實際重開並重讀所列原始頁面；正文仍支持既有原始發布、現行資格、辦法或措施描述，未見足以改變承諾、研議、已實施與成效主張分界的新正式文件。核對範圍限所列來源，不等同獨立全面成效驗證。",
+      "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "evidence": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202610100222.aspx",
+          "read_at": "2026-12-03T08:52:51+08:00",
+          "accessed_at": "2026-12-03T08:52:51+08:00",
+          "method": "source_pages_read",
+          "finding": "實際讀取第343至357行：李四川談樹林軌道、科學城與AI廊帶；鶯歌觀光是蘇巧慧主張。 本輪於2026-12-03實際重新開啟並重讀原頁正文；原文仍支持上述具體判讀，未見足以改變承諾、研議、已實施或成效主張分界的新內容。",
+          "body_sha256": "b406997da09209e08cbab5ee8673c83e3ec98d7ee41487309ea20aaef702c85c"
+        }
+      ]
+    }
+  ]
+}
