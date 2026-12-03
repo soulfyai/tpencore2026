@@ -1987,6 +1987,15 @@
       "checked_at": "2026-12-03T08:52:51+08:00",
       "note": "本輪重讀既有資料，原媒體頁阻擋自動存取；另實際開啟臺北市教育局2026年8月31日原始發布，確認「鮮奶週報－生生喝鮮奶3.0」自開學日擴大至國中並已正式上路。僅補強官方實施來源，政策內容與已實施判讀不變。",
       "verification_scope": "listed_original_release_current_eligibility_or_implementation_sources_only_not_independent_comprehensive_outcome_verification",
+      "changes": {
+        "plain": "115學年開學日（2026年8月31日）起擴大到國中，國中生用數位學生證每週兌換1瓶乳品或豆漿；臺北市教育局同日發布已正式上路。全市約28.9萬名學生受惠為市府公布數字，非本輪獨立成效驗證。",
+        "phase": "已實施",
+        "sources": [
+          "tp-s27",
+          "tp-s28",
+          "pa-tp-milk-3-0-official-20260831"
+        ]
+      },
       "evidence": [
         {
           "url": "https://www.taiwannews.com.tw/zh/news/6413735",
